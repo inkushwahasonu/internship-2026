@@ -1,0 +1,44 @@
+.main_banner {
+  min-height: 50vh;
+  height: auto;
+  width: 100%;
+  background-color: #4338ca;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 100px;
+  flex-wrap: wrap;
+  padding: 100px 100px;
+
+  .banner_left {
+    flex: 1;
+    .sub_title {
+      color: #aaabac;
+      font-size: 20px;
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+    .title {
+      font-size: 55px;
+      font-weight: 900;
+      color: #fff;
+      max-width: 100%;
+      text-wrap: wrap;
+      line-height: 1.2;
+      margin-bottom: 15px;
+    }
+    .description {
+      color: #dcdcdc;
+      font-size: 18px;
+    }
+  }
+
+  .banner_right {
+    flex: 1;
+
+    .banner_image {
+      border-radius: 15px;
+    }
+  }
+}
