@@ -1,5 +1,6 @@
 export interface ICartItem {
   id: number;
+  productId: number;
   title: string;
   category: string;
   price: number;
@@ -8,5 +9,6 @@ export interface ICartItem {
   reviews: number;
   badge?: string;
   image: string;
-  quantity: number; // Added quantity property
+  quantity: number;
+  _mockApiId?: string; // mockapi.io's own row id, used for PUT/DELETE
 }
